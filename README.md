@@ -1,33 +1,31 @@
 # Feira
-Este projeto é uma plataforma de comércio de produtos naturais, utilizando de smart contracts da blockchain
 
-# Estrutura do Projeto
-- /pages: Contém as páginas do projeto, como home, produtos, rastreamento, login, cadastro etc...
-- /css: Estilização das páginas do projeto
-- /data: arquivos javascript de mock
-- /components: header, sidebar e timeline.jsx
+Loja virtual de produtos naturais, que liga o produtor ao consumidor. Projeto acadêmico da FIAP.
 
-#Como Executar
-- Faça o dowload ou clone desse repositório
-- Abra a pasta OTIS e rode o comando NPM install
-- Após isso, NPM RUN DEV
+[Abrir a loja](https://feira-kappa.vercel.app)
 
-# Funcionalidades
-- Home Inicial
-- Cadastro e Login de usuários
-- Sistema de check-in e check-out de vendas
-- Filtro de produtos
+![Catálogo de produtos](docs/tela.webp)
 
+## Funcionalidades
 
-# Tecnologias Utilizadas
-- HTML5
-- CSS3 (Bootstrap e estilos próprios)
-- JavaScript
-- React
+- Catálogo com filtros
+- Carrinho e checkout
+- Rastreamento do pedido
+- Cadastro e login
 
-# Desenvolvido por
-- Fabrício Alves Magoga
-- Pedro Dalmas Batista e Souza
-- Lucas Akira Teruya
-- João Pedro Benedet
-- Alan Carlos Bernardes de Lima
+É um protótipo de front-end, sem vendas reais. A proposta prevê rastreabilidade com blockchain; nesta versão, ela é simulada com um código SHA-256 gerado no navegador.
+
+## Tecnologias
+
+React, Vite, React Router e Bootstrap.
+
+## Como executar
+
+```bash
+npm install
+npm run dev
+```
+
+## Equipe
+
+Alan Carlos Bernardes de Lima, Fabrício Alves Magoga, João Vitor Benedet, Lucas Akira Teruya e Pedro Dalmas Batista e Souza.
